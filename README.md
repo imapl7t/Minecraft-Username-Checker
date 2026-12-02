@@ -15,7 +15,7 @@ Vibe Coded
 
 [6] Sequential (100,101,102,103,104,105 ETC)
 
-#HOW IT WORKS
+# HOW IT WORKS
 auto generates 4  Characters and combines numbers and Characters and often Just characters
 it makes an folder where the Python file is located , then puts the Available Usernames Into the folder named Available_Username_{number}.txt (sequential 1,2,3,4,5,6,7 Etcetera )
 Open the TXT file to check the Available Usernames
